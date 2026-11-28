@@ -22,7 +22,7 @@ if __name__ == "__main__":  # 不在"中间"，而是**"运行部分"的开头**
     initial_height = rose.height
     # initial_height = rose.height 可以直接使用，不必声明类型；
     # 也可以明确写成：initial_height: float = rose.height
-    print("=== Garden Plant Registry ===")
+    print("=== Garden Plant Growth ===")
     rose.show()
     for i in range(1, 8):
         print(f"=== Day {i} ===")

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3  # 直接执行这个文件时，用 Python 3 来运行。
+#!/usr/bin/env python3
 
 if __name__ == "__main__":
     name = "Rose"

@@ -6,8 +6,6 @@ class Plant:
         self._day_age = 0
         self.set_height(height)
         self.set_age(day_age)
-        self.get_height()
-        self.get_age()
 
     def set_height(self, height: float) -> bool:
         if height < 0:
@@ -32,11 +30,15 @@ class Plant:
         return self._day_age
 
     def show(self) -> None:
-        print(f"{self.name}: {self.get_height():.1f}cm, {self.get_age()} days old")
+        print(
+            f"{self.name}: "
+            f"{self.get_height():.1f}cm, "
+            f"{self.get_age()} days old"
+        )
 
 
 if __name__ == "__main__":
-    rose = Plant("Rose", 25, 30)
+    rose = Plant("Rose", 15, 10)
     print("=== Garden Security System ===")
     print("Plant Created: ", end="")
     rose.show()
@@ -51,5 +53,5 @@ if __name__ == "__main__":
     if not rose.set_age(-5):
         print("Age update rejected")
     print("")
-    print(f"Current state:", end="")
+    print("Current state: ", end="")
     rose.show()
