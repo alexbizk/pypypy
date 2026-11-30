@@ -1,0 +1,7 @@
+M02_materials/
+.DS_Store
+.mypy_cache/
+__pycache__/
+.notes_organized.md
+.notes.md
+.python_module00&01_notes.md
